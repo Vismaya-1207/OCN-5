@@ -135,6 +135,8 @@ plt.show()
 ```
 
 ## Output
+<img width="920" height="1515" alt="WhatsApp Image 2026-12-03 at 1 49 02 PM" src="https://github.com/user-attachments/assets/1abe9c14-17ad-4ba1-9e86-780a0f540905" />
+
  <img width="571" height="455" alt="image" src="https://github.com/user-attachments/assets/b17fcd8d-e78f-4772-b79e-7a5c2b6509cd" />
 
 <img width="562" height="455" alt="image" src="https://github.com/user-attachments/assets/257e3a67-9224-417f-8e5d-a5f54b884fce" />
